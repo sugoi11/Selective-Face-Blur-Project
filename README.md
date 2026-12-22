@@ -4,6 +4,8 @@ A live webcam program that blurs only the faces you choose. Everyone else stays 
 
 Built with Python, OpenCV and NumPy as a computer vision final project.
 
+Demo video: https://youtu.be/uGs3uU0NWjE
+
 ## Setup
 
 You need Python 3 and a webcam.
